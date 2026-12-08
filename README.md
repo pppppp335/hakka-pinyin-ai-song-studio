@@ -1,48 +1,45 @@
 # 客語拼音 × AI Song Studio
 
-客語拼音對照與歌曲創作靈感的純前端靜態網站。使用 HTML、CSS、原生 JavaScript 與 JSON，不需要後端、建置工具或付費 API Key。
+結合「客語多國語拼音對照」與「AI 歌曲創作靈感產生器」的純前端互動網頁，專為客語文化學習者、獨立音樂創作者與 AI 音樂入門玩家設計。採用原生 HTML5 / CSS3 / ES6+ JavaScript 與結構化 JSON，無須後端與外部 API Key 即可部署於 Render Static Site。
+
+## 目標使用者與解決痛點
+- **客語初學者與多語學習者**：提供四縣腔、海陸腔對照與英語／日語近似發音，並收錄教育部《臺灣客家語拼音方案》21 聲母、韻母結構與聲調對照表。
+- **AI 音樂創作者（Suno / Udio 玩家）**：解決「想寫客語歌卻不知從何下筆」的痛點，直接提供歌曲主題段落（Verse / Chorus / Bridge）、示範客語副歌句，以及一鍵複製的英文 AI 音樂生成 Prompt。
 
 ## 核心功能
-
-- 搜尋客語漢字、華語釋義、四縣腔／海陸腔拼音及英日近似音。
-- 依五種生活分類篩選詞彙，切換腔調並複製拼音。
-- 選擇歌曲主題、曲風與人聲，取得 Verse、Chorus、Bridge 創作提示。
-- 點選推薦詞彙查看多腔拼音與近似音。
-- 產生可編輯的 Suno／Udio 英文 Prompt，複製 Prompt 或完整創作靈感。
+- **教育部客語拼音系統總覽**：可展開查閱 21 聲母（含四縣 17 音與海陸 4 捲舌音）、鼻音與入聲韻尾規則，以及四縣／海陸聲調對照表。
+- **36 筆高頻客語詞彙與多國語對照**：支援關鍵字即時搜尋（漢字、華語、客語拼音、英日近似音）、五大生活分類篩選、四縣／海陸／雙腔切換與單筆複製。
+- **歌曲靈感工作室與示範歌詞**：選擇創作主題、音樂曲風與人聲設定（或使用隨機靈感），產出完整段落建議、客語副歌示範句與可點擊查看拼音的推薦詞彙。
+- **AI Prompt 編輯與一鍵複製**：支援自由微調 Prompt 並提供一鍵複製（含 Clipboard API 降級備援與 Toast 回饋）。
 
 ## 專案結構
+- `index.html`：主頁面與語意化雙模組結構
+- `css/style.css`：客庄藍染與山林茶韻配色系統、RWD 響應式排版
+- `js/app.js`：資料載入、拼音系統渲染、搜尋篩選、靈感組合與剪貼簿邏輯
+- `data/hakka_data.json`：36 筆詞彙、21 聲母／韻母／聲調規則、5 種主題與 5 種曲風模板
+- `.gitignore`：排除系統暫存檔、編輯器設定與環境變數
+- `README.md`：專案說明、部署方式與 AI 協作紀錄
 
-- index.html
-- css/style.css
-- js/app.js
-- data/hakka_data.json
-- .gitignore
-- README.md
+## 本地啟動方式
+因網頁透過 `fetch()` 讀取 `data/hakka_data.json`，請使用本機 HTTP 伺服器開啟（請勿直接雙擊 `file://` 開啟）：
 
-## 本地開啟
+```bash
+python -m http.server 8000
+```
 
-由於網站透過 fetch() 載入 JSON，請使用本機 HTTP 伺服器，不要直接以 file:// 開啟。
+接著於瀏覽器開啟 `http://localhost:8000`（或使用 VS Code **Live Server**）。
 
-在專案根目錄執行：
+## Render Static Site 部署設定
+1. 將專案推送至 GitHub 公開儲存庫。
+2. 於 Render 點選 **New + → Static Site** 並連結該儲存庫。
+3. **Build Command** 留空，**Publish Directory** 設為 `.`，點擊部署即可。
 
-    python3 -m http.server 8000
+**線上部署網址：**（部署完成後填入）
 
-然後前往 http://localhost:8000。也可使用 VS Code Live Server 外掛開啟 index.html。
-
-## Render Static Site 部署
-
-1. 將專案推送至 Git 儲存庫並在 Render 建立 Static Site。
-2. 若檔案位於儲存庫根目錄，Root Directory 留空。
-3. Build Command 留空；Publish Directory 設為 .
-4. 建立網站並等待部署完成。
-
-**線上部署網址：**（部署後填入）
-
-## 拼音資料說明
-
-拼音、例句及英語／日語近似音為介面示例和入門參考。近似音不是正式標音；正式教學或出版用途，請參照教育部客語辭典並向在地母語者確認腔調、聲調與用字。
-
-## AI 協作開發紀錄
-
-- 階段一：Gemini 進行需求拆解與規格設計。
-- 階段二：Codex 完成前端程式撰寫。
+## AI 協作與除錯紀錄
+1. **階段一（Gemini）**：拆解考題需求與目標使用者，定義 `hakka_data.json` 資料架構、前端介面結構與 Codex 開發規格提示詞。
+2. **階段二（Codex）**：依據規格產出純前端網頁原型與初始詞庫。
+3. **整合測試與除錯優化（Gemini 協助檢核）**：
+   - 修正 `js/app.js` 中 `fullInspiration()` 字串未跳脫換行導致的 `SyntaxError`。
+   - 補強字典卡片直接顯示英語／日語近似發音，完善多國語對照體驗。
+   - 校正詞彙「靚」的客語讀音（四縣腔 `jiangˊ`／海陸腔 `ziangˋ`），並擴充至 36 筆詞彙、補齊 21 聲母／韻母／聲調總表與示範副歌歌詞。

@@ -1,38 +1,777 @@
 {
- "pinyin_entries":[
-  {"id":"hk-001","hakka_word":"承蒙你","category":"日常問候","mandarin":"謝謝你、多謝你","sixian_pinyin":"siinˇ mungˇ ngiˇ","hailu_pinyin":"shinˊ mungˊ ngiˊ","english_approx":"shin-mung-ngee","japanese_approx":"シン・ムン・ギ (shin mun gi)","tone_note":"表達感謝，語氣親切；拼音請以在地腔口核對。","example":"承蒙你，𠊎正歡喜（謝謝你，我很高興）。"},
-  {"id":"hk-002","hakka_word":"食飽吂","category":"日常問候","mandarin":"吃飽了嗎？","sixian_pinyin":"siidˋ bauˋ mangˇ","hailu_pinyin":"shidˋ bauˊ mangˋ","english_approx":"seed-bow-mung","japanese_approx":"シッ・バウ・マン (shid bau mang)","tone_note":"常見日常問候，也表達對對方的關心。","example":"你食飽吂？（你吃飽了嗎？）"},
-  {"id":"hk-003","hakka_word":"你好","category":"日常問候","mandarin":"你好","sixian_pinyin":"ngiˇ hoˋ","hailu_pinyin":"ngiˋ hoˊ","english_approx":"nee-how","japanese_approx":"ンギ・ホー (ngi ho)","tone_note":"各地說法可能略有差異。","example":"先生，你好（先生，你好）。"},
-  {"id":"hk-004","hakka_word":"早安","category":"日常問候","mandarin":"早上好","sixian_pinyin":"zoˋ onˊ","hailu_pinyin":"zoˊ onˋ","english_approx":"dzo-on","japanese_approx":"ゾー・オン (zo on)","tone_note":"早晨打招呼的說法。","example":"大家早安！（大家早上好！）"},
-  {"id":"hk-005","hakka_word":"桐花","category":"自然風景","mandarin":"油桐花","sixian_pinyin":"tungˇ faˊ","hailu_pinyin":"tungˋ faˋ","english_approx":"toong-fah","japanese_approx":"トン・ファー (tung fa)","tone_note":"桐花是客庄山城與五月的代表意象。","example":"山項个桐花開了（山上的桐花開了）。"},
-  {"id":"hk-006","hakka_word":"山","category":"自然風景","mandarin":"山","sixian_pinyin":"sanˊ","hailu_pinyin":"sanˋ","english_approx":"sahn","japanese_approx":"サン (san)","tone_note":"山景常見於客庄生活與歌謠。","example":"𠊎屋下附近有一座山（我家附近有一座山）。"},
-  {"id":"hk-007","hakka_word":"水","category":"自然風景","mandarin":"水","sixian_pinyin":"suiˋ","hailu_pinyin":"shuiˊ","english_approx":"sway","japanese_approx":"スイ (sui)","tone_note":"拼音和調值依腔調而異。","example":"溪壩个水清清（溪邊的水清澈清澈）。"},
-  {"id":"hk-008","hakka_word":"月光","category":"自然風景","mandarin":"月亮的光","sixian_pinyin":"ngiedˋ gongˊ","hailu_pinyin":"ngiedˋ gongˋ","english_approx":"nyeht-gong","japanese_approx":"ニェッ・ゴン (ngied gong)","tone_note":"適合描寫夜色與思念；注意入聲韻尾。","example":"月光照入窗（月光照進窗戶）。"},
-  {"id":"hk-009","hakka_word":"擂茶","category":"飲食文化","mandarin":"擂茶","sixian_pinyin":"luiˇ caˊ","hailu_pinyin":"luiˋ caˋ","english_approx":"looey-tsah","japanese_approx":"ルイ・ツァー (lui tsa)","tone_note":"客家飲食文化之一，常與親友共享。","example":"大家共下食擂茶（大家一起喝擂茶）。"},
-  {"id":"hk-010","hakka_word":"粄","category":"飲食文化","mandarin":"以米製作的粄食","sixian_pinyin":"banˋ","hailu_pinyin":"banˊ","english_approx":"bahn","japanese_approx":"バン (ban)","tone_note":"粄是客家米食常見用字。","example":"𠊎阿婆做个粄盡好食（我奶奶做的粄很好吃）。"},
-  {"id":"hk-011","hakka_word":"茶","category":"飲食文化","mandarin":"茶","sixian_pinyin":"caˇ","hailu_pinyin":"caˋ","english_approx":"tsah","japanese_approx":"ツァー (tsa)","tone_note":"茶與客庄待客、相聚的生活意象相連。","example":"請入來食茶（請進來喝茶）。"},
-  {"id":"hk-012","hakka_word":"好食","category":"飲食文化","mandarin":"好吃","sixian_pinyin":"hoˋ siidˋ","hailu_pinyin":"hoˊ shidˋ","english_approx":"how-seed","japanese_approx":"ホー・シッ (ho shid)","tone_note":"用來稱讚食物美味。","example":"這兜菜當好食（這些菜很好吃）。"},
-  {"id":"hk-013","hakka_word":"靚","category":"情感抒發","mandarin":"漂亮、好看","sixian_pinyin":"jiangˊ","hailu_pinyin":"ziangˋ","english_approx":"jyang","japanese_approx":"ジャン (jan)","tone_note":"可形容人物、景色或歌聲。","example":"今晡日个天時當靚（今天的天氣很好）。"},
-  {"id":"hk-014","hakka_word":"想你","category":"情感抒發","mandarin":"想念你","sixian_pinyin":"xiongˋ ngiˇ","hailu_pinyin":"siongˊ ngiˋ","english_approx":"shyong-nee","japanese_approx":"シオン・ンギ (siong ngi)","tone_note":"適合思念或告白主題，標音供入門參考。","example":"𠊎當想你（我很想你）。"},
-  {"id":"hk-015","hakka_word":"轉屋下","category":"情感抒發","mandarin":"回家","sixian_pinyin":"zonˋ vugˋ haˊ","hailu_pinyin":"zhonˊ vugˋ haˋ","english_approx":"dzon-vook-hah","japanese_approx":"ゾン・ヴッ・ハー (zhon vug ha)","tone_note":"屋下有家與家人的意涵，常帶歸屬感。","example":"暗晡頭𠊎愛轉屋下（今晚我要回家）。"},
-  {"id":"hk-016","hakka_word":"細妹仔","category":"日常問候","mandarin":"女孩、年輕女子","sixian_pinyin":"se moiˋ eˋ","hailu_pinyin":"se moiˊ eˊ","english_approx":"say-moy-eh","japanese_approx":"セー・モイ・エ (se moi e)","tone_note":"常見稱呼，使用情境依地區與語境而異。","example":"該個細妹仔唱山歌當好聽（那位女孩唱山歌很好聽）。"},
-  {"id":"hk-017","hakka_word":"山歌","category":"節慶生活","mandarin":"山歌","sixian_pinyin":"sanˊ goˊ","hailu_pinyin":"sanˋ goˋ","english_approx":"sahn-gaw","japanese_approx":"サン・ゴー (san go)","tone_note":"客家重要傳統歌謠形式，也常以對唱傳情。","example":"細人仔學唱山歌（小朋友學唱山歌）。"},
-  {"id":"hk-018","hakka_word":"過年","category":"節慶生活","mandarin":"過農曆新年","sixian_pinyin":"goˋ ngienˇ","hailu_pinyin":"goˇ ngienˋ","english_approx":"gaw-nyen","japanese_approx":"ゴー・ニェン (go ngien)","tone_note":"年節時家人團聚、準備節慶食物。","example":"過年時一家人共下食飯（過年時一家人一起吃飯）。"},
-  {"id":"hk-019","hakka_word":"鬧熱","category":"節慶生活","mandarin":"熱鬧","sixian_pinyin":"nauˋ ngiedˋ","hailu_pinyin":"nauˊ ngiedˋ","english_approx":"now-nyeht","japanese_approx":"ナウ・ニェッ (nau ngied)","tone_note":"可形容廟會、市集或節慶氣氛。","example":"夜市真鬧熱（夜市很熱鬧）。"},
-  {"id":"hk-020","hakka_word":"共下","category":"節慶生活","mandarin":"一起、共同","sixian_pinyin":"kiungˋ haˊ","hailu_pinyin":"kiungˇ haˋ","english_approx":"kyong-hah","japanese_approx":"キョン・ハー (kiung ha)","tone_note":"表示一起行動，也帶相互陪伴的感覺。","example":"大家共下來唱歌（大家一起來唱歌）。"}
+ "pinyin_entries": [
+  {
+   "id": "hk-001",
+   "hakka_word": "承蒙你",
+   "category": "日常問候",
+   "mandarin": "謝謝你、多謝你",
+   "sixian_pinyin": "siinˇ mungˇ ngiˇ",
+   "hailu_pinyin": "shinˊ mungˊ ngiˊ",
+   "english_approx": "shin-mung-ngee",
+   "japanese_approx": "シン・ムン・ギ (shin mun gi)",
+   "tone_note": "表達感謝，語氣親切；拼音請以在地腔口核對。",
+   "example": "承蒙你，𠊎正歡喜（謝謝你，我很高興）。"
+  },
+  {
+   "id": "hk-002",
+   "hakka_word": "食飽吂",
+   "category": "日常問候",
+   "mandarin": "吃飽了嗎？",
+   "sixian_pinyin": "siidˋ bauˋ mangˇ",
+   "hailu_pinyin": "shidˋ bauˊ mangˋ",
+   "english_approx": "seed-bow-mung",
+   "japanese_approx": "シッ・バウ・マン (shid bau mang)",
+   "tone_note": "常見日常問候，也表達對對方的關心。",
+   "example": "你食飽吂？（你吃飽了嗎？）"
+  },
+  {
+   "id": "hk-003",
+   "hakka_word": "你好",
+   "category": "日常問候",
+   "mandarin": "你好",
+   "sixian_pinyin": "ngiˇ hoˋ",
+   "hailu_pinyin": "ngiˋ hoˊ",
+   "english_approx": "nee-how",
+   "japanese_approx": "ンギ・ホー (ngi ho)",
+   "tone_note": "各地說法可能略有差異。",
+   "example": "先生，你好（先生，你好）。"
+  },
+  {
+   "id": "hk-004",
+   "hakka_word": "早安",
+   "category": "日常問候",
+   "mandarin": "早上好",
+   "sixian_pinyin": "zoˋ onˊ",
+   "hailu_pinyin": "zoˊ onˋ",
+   "english_approx": "dzo-on",
+   "japanese_approx": "ゾー・オン (zo on)",
+   "tone_note": "早晨打招呼的說法。",
+   "example": "大家早安！（大家早上好！）"
+  },
+  {
+   "id": "hk-005",
+   "hakka_word": "桐花",
+   "category": "自然風景",
+   "mandarin": "油桐花",
+   "sixian_pinyin": "tungˇ faˊ",
+   "hailu_pinyin": "tungˋ faˋ",
+   "english_approx": "toong-fah",
+   "japanese_approx": "トン・ファー (tung fa)",
+   "tone_note": "桐花是客庄山城與五月的代表意象。",
+   "example": "山項个桐花開了（山上的桐花開了）。"
+  },
+  {
+   "id": "hk-006",
+   "hakka_word": "山",
+   "category": "自然風景",
+   "mandarin": "山",
+   "sixian_pinyin": "sanˊ",
+   "hailu_pinyin": "sanˋ",
+   "english_approx": "sahn",
+   "japanese_approx": "サン (san)",
+   "tone_note": "山景常見於客庄生活與歌謠。",
+   "example": "𠊎屋下附近有一座山（我家附近有一座山）。"
+  },
+  {
+   "id": "hk-007",
+   "hakka_word": "水",
+   "category": "自然風景",
+   "mandarin": "水",
+   "sixian_pinyin": "suiˋ",
+   "hailu_pinyin": "shuiˊ",
+   "english_approx": "sway",
+   "japanese_approx": "スイ (sui)",
+   "tone_note": "拼音和調值依腔調而異。",
+   "example": "溪壩个水清清（溪邊的水清澈清澈）。"
+  },
+  {
+   "id": "hk-008",
+   "hakka_word": "月光",
+   "category": "自然風景",
+   "mandarin": "月亮的光",
+   "sixian_pinyin": "ngiedˋ gongˊ",
+   "hailu_pinyin": "ngiedˋ gongˋ",
+   "english_approx": "nyeht-gong",
+   "japanese_approx": "ニェッ・ゴン (ngied gong)",
+   "tone_note": "適合描寫夜色與思念；注意入聲韻尾。",
+   "example": "月光照入窗（月光照進窗戶）。"
+  },
+  {
+   "id": "hk-009",
+   "hakka_word": "擂茶",
+   "category": "飲食文化",
+   "mandarin": "擂茶",
+   "sixian_pinyin": "luiˇ caˊ",
+   "hailu_pinyin": "luiˋ caˋ",
+   "english_approx": "looey-tsah",
+   "japanese_approx": "ルイ・ツァー (lui tsa)",
+   "tone_note": "客家飲食文化之一，常與親友共享。",
+   "example": "大家共下食擂茶（大家一起喝擂茶）。"
+  },
+  {
+   "id": "hk-010",
+   "hakka_word": "粄",
+   "category": "飲食文化",
+   "mandarin": "以米製作的粄食",
+   "sixian_pinyin": "banˋ",
+   "hailu_pinyin": "banˊ",
+   "english_approx": "bahn",
+   "japanese_approx": "バン (ban)",
+   "tone_note": "粄是客家米食常見用字。",
+   "example": "𠊎阿婆做个粄盡好食（我奶奶做的粄很好吃）。"
+  },
+  {
+   "id": "hk-011",
+   "hakka_word": "茶",
+   "category": "飲食文化",
+   "mandarin": "茶",
+   "sixian_pinyin": "caˇ",
+   "hailu_pinyin": "caˋ",
+   "english_approx": "tsah",
+   "japanese_approx": "ツァー (tsa)",
+   "tone_note": "茶與客庄待客、相聚的生活意象相連。",
+   "example": "請入來食茶（請進來喝茶）。"
+  },
+  {
+   "id": "hk-012",
+   "hakka_word": "好食",
+   "category": "飲食文化",
+   "mandarin": "好吃",
+   "sixian_pinyin": "hoˋ siidˋ",
+   "hailu_pinyin": "hoˊ shidˋ",
+   "english_approx": "how-seed",
+   "japanese_approx": "ホー・シッ (ho shid)",
+   "tone_note": "用來稱讚食物美味。",
+   "example": "這兜菜當好食（這些菜很好吃）。"
+  },
+  {
+   "id": "hk-013",
+   "hakka_word": "靚",
+   "category": "情感抒發",
+   "mandarin": "漂亮、好看",
+   "sixian_pinyin": "jiangˊ",
+   "hailu_pinyin": "ziangˋ",
+   "english_approx": "jyang",
+   "japanese_approx": "ジャン (jan)",
+   "tone_note": "可形容人物、景色或歌聲。",
+   "example": "今晡日个天時當靚（今天的天氣很好）。"
+  },
+  {
+   "id": "hk-014",
+   "hakka_word": "想你",
+   "category": "情感抒發",
+   "mandarin": "想念你",
+   "sixian_pinyin": "xiongˋ ngiˇ",
+   "hailu_pinyin": "siongˊ ngiˋ",
+   "english_approx": "shyong-nee",
+   "japanese_approx": "シオン・ンギ (siong ngi)",
+   "tone_note": "適合思念或告白主題，標音供入門參考。",
+   "example": "𠊎當想你（我很想你）。"
+  },
+  {
+   "id": "hk-015",
+   "hakka_word": "轉屋下",
+   "category": "情感抒發",
+   "mandarin": "回家",
+   "sixian_pinyin": "zonˋ vugˋ haˊ",
+   "hailu_pinyin": "zhonˊ vugˋ haˋ",
+   "english_approx": "dzon-vook-hah",
+   "japanese_approx": "ゾン・ヴッ・ハー (zhon vug ha)",
+   "tone_note": "屋下有家與家人的意涵，常帶歸屬感。",
+   "example": "暗晡頭𠊎愛轉屋下（今晚我要回家）。"
+  },
+  {
+   "id": "hk-016",
+   "hakka_word": "細妹仔",
+   "category": "日常問候",
+   "mandarin": "女孩、年輕女子",
+   "sixian_pinyin": "se moiˋ eˋ",
+   "hailu_pinyin": "se moiˊ eˊ",
+   "english_approx": "say-moy-eh",
+   "japanese_approx": "セー・モイ・エ (se moi e)",
+   "tone_note": "常見稱呼，使用情境依地區與語境而異。",
+   "example": "該個細妹仔唱山歌當好聽（那位女孩唱山歌很好聽）。"
+  },
+  {
+   "id": "hk-017",
+   "hakka_word": "山歌",
+   "category": "節慶生活",
+   "mandarin": "山歌",
+   "sixian_pinyin": "sanˊ goˊ",
+   "hailu_pinyin": "sanˋ goˋ",
+   "english_approx": "sahn-gaw",
+   "japanese_approx": "サン・ゴー (san go)",
+   "tone_note": "客家重要傳統歌謠形式，也常以對唱傳情。",
+   "example": "細人仔學唱山歌（小朋友學唱山歌）。"
+  },
+  {
+   "id": "hk-018",
+   "hakka_word": "過年",
+   "category": "節慶生活",
+   "mandarin": "過農曆新年",
+   "sixian_pinyin": "goˋ ngienˇ",
+   "hailu_pinyin": "goˇ ngienˋ",
+   "english_approx": "gaw-nyen",
+   "japanese_approx": "ゴー・ニェン (go ngien)",
+   "tone_note": "年節時家人團聚、準備節慶食物。",
+   "example": "過年時一家人共下食飯（過年時一家人一起吃飯）。"
+  },
+  {
+   "id": "hk-019",
+   "hakka_word": "鬧熱",
+   "category": "節慶生活",
+   "mandarin": "熱鬧",
+   "sixian_pinyin": "nauˋ ngiedˋ",
+   "hailu_pinyin": "nauˊ ngiedˋ",
+   "english_approx": "now-nyeht",
+   "japanese_approx": "ナウ・ニェッ (nau ngied)",
+   "tone_note": "可形容廟會、市集或節慶氣氛。",
+   "example": "夜市真鬧熱（夜市很熱鬧）。"
+  },
+  {
+   "id": "hk-020",
+   "hakka_word": "共下",
+   "category": "節慶生活",
+   "mandarin": "一起、共同",
+   "sixian_pinyin": "kiungˋ haˊ",
+   "hailu_pinyin": "kiungˇ haˋ",
+   "english_approx": "kyong-hah",
+   "japanese_approx": "キョン・ハー (kiung ha)",
+   "tone_note": "表示一起行動，也帶相互陪伴的感覺。",
+   "example": "大家共下來唱歌（大家一起來唱歌）。"
+  },
+  {
+   "id": "hk-021",
+   "hakka_word": "𠊎",
+   "category": "日常問候",
+   "mandarin": "我（第一人稱）",
+   "sixian_pinyin": "ngaiˇ",
+   "hailu_pinyin": "ngaiˋ",
+   "english_approx": "ngai",
+   "japanese_approx": "ンガイ (ngai)",
+   "tone_note": "客語最經典的自稱本字，寫歌詞幾乎必用。",
+   "example": "𠊎係苗栗人（我是苗栗人）。"
+  },
+  {
+   "id": "hk-022",
+   "hakka_word": "佢",
+   "category": "日常問候",
+   "mandarin": "他／她（第三人稱）",
+   "sixian_pinyin": "giˇ",
+   "hailu_pinyin": "giˋ",
+   "english_approx": "gee",
+   "japanese_approx": "ギ (gi)",
+   "tone_note": "客語第三人稱本字，不分男女皆用「佢」。",
+   "example": "佢唱歌當好聽（他／她唱歌很好聽）。"
+  },
+  {
+   "id": "hk-023",
+   "hakka_word": "毋使客氣",
+   "category": "日常問候",
+   "mandarin": "不用客氣",
+   "sixian_pinyin": "mˇ siiˋ hagˋ hi",
+   "hailu_pinyin": "mˋ shiˊ hagˋ hiˋ",
+   "english_approx": "mm-sii-hahg-hee",
+   "japanese_approx": "ム・シ・ハッ・ヒ (m sii hag hi)",
+   "tone_note": "「毋使」意為不用，日常對話極常見。",
+   "example": "坐來食茶，毋使客氣（坐下來喝茶，不用客氣）。"
+  },
+  {
+   "id": "hk-024",
+   "hakka_word": "正來尞",
+   "category": "日常問候",
+   "mandarin": "再來玩（道別語）",
+   "sixian_pinyin": "zangˇ loiˇ liau",
+   "hailu_pinyin": "zhangˋ loiˋ liauˋ",
+   "english_approx": "dzang-loy-lyow",
+   "japanese_approx": "ザン・ロイ・リャウ (zang loi liau)",
+   "tone_note": "「尞」是遊玩、拜訪的意思，客人離開時的溫暖道別。",
+   "example": "有閒正來尞喔！（有空再來玩喔！）"
+  },
+  {
+   "id": "hk-025",
+   "hakka_word": "日頭",
+   "category": "自然風景",
+   "mandarin": "太陽",
+   "sixian_pinyin": "ngidˋ teuˇ",
+   "hailu_pinyin": "ngidˋ teuˋ",
+   "english_approx": "nyeht-teh-oo",
+   "japanese_approx": "ニェッ・テウ (ngid teu)",
+   "tone_note": "極具畫面感的客語名詞，適合寫晨光或希望感。",
+   "example": "日頭出來了，天光了（太陽出來了，天亮了）。"
+  },
+  {
+   "id": "hk-026",
+   "hakka_word": "落雨",
+   "category": "自然風景",
+   "mandarin": "下雨",
+   "sixian_pinyin": "log ngiˋ",
+   "hailu_pinyin": "logˋ rhuiˊ",
+   "english_approx": "lohg-nyee",
+   "japanese_approx": "ロッ・ンギ (log ngi)",
+   "tone_note": "四縣「雨」讀 ngiˋ，海陸讀 rhuiˊ，兩腔差異明顯。",
+   "example": "外背落雨了，記得帶遮仔（外面下雨了，記得帶傘）。"
+  },
+  {
+   "id": "hk-027",
+   "hakka_word": "星仔",
+   "category": "自然風景",
+   "mandarin": "星星",
+   "sixian_pinyin": "senˊ eˋ",
+   "hailu_pinyin": "sinˋ erˋ",
+   "english_approx": "sen-eh",
+   "japanese_approx": "セン・エ (sen e)",
+   "tone_note": "加「仔」字尾帶出可愛與親暱感，適合抒情夜曲。",
+   "example": "暗晡頭天頂當多星仔（晚上天上很多星星）。"
+  },
+  {
+   "id": "hk-028",
+   "hakka_word": "風",
+   "category": "自然風景",
+   "mandarin": "風",
+   "sixian_pinyin": "fungˊ",
+   "hailu_pinyin": "fungˋ",
+   "english_approx": "foong",
+   "japanese_approx": "フン (fung)",
+   "tone_note": "單音節自然意象，容易與華語歌詞押韻銜接。",
+   "example": "山項个風涼涼（山上的風涼涼的）。"
+  },
+  {
+   "id": "hk-029",
+   "hakka_word": "啉茶",
+   "category": "飲食文化",
+   "mandarin": "喝茶",
+   "sixian_pinyin": "limˊ caˇ",
+   "hailu_pinyin": "limˋ caˋ",
+   "english_approx": "lim-tsah",
+   "japanese_approx": "リム・ツァー (lim tsa)",
+   "tone_note": "客語「喝」常用「啉 (limˊ)」或「食 (siidˋ)」。",
+   "example": "下晝共下來啉茶（下午一起來喝茶）。"
+  },
+  {
+   "id": "hk-030",
+   "hakka_word": "客家小炒",
+   "category": "飲食文化",
+   "mandarin": "客家小炒",
+   "sixian_pinyin": "hagˋ gaˊ seuˋ cauˋ",
+   "hailu_pinyin": "hagˋ gaˋ seuˊ cauˊ",
+   "english_approx": "hahg-gah-say-oo-tsow",
+   "japanese_approx": "ハッ・ガ・セウ・ツァウ (hag ga seu cau)",
+   "tone_note": "最具代表性的客家菜餚，適合熱鬧或家鄉菜主題。",
+   "example": "過年桌頂一定有客家小炒（過年桌上一定有客家小炒）。"
+  },
+  {
+   "id": "hk-031",
+   "hakka_word": "菜脯",
+   "category": "飲食文化",
+   "mandarin": "蘿蔔乾",
+   "sixian_pinyin": "coi puˋ",
+   "hailu_pinyin": "coiˇ puˊ",
+   "english_approx": "tsoy-poo",
+   "japanese_approx": "ツォイ・プー (coi pu)",
+   "tone_note": "客庄日常醬缸文化代表，常出現在懷舊主題歌曲。",
+   "example": "阿婆曬个菜脯當香（奶奶曬的蘿蔔乾很香）。"
+  },
+  {
+   "id": "hk-032",
+   "hakka_word": "歡喜",
+   "category": "情感抒發",
+   "mandarin": "開心、喜歡",
+   "sixian_pinyin": "fonˊ hiˋ",
+   "hailu_pinyin": "fonˋ hiˊ",
+   "english_approx": "fawn-hee",
+   "japanese_approx": "フォン・ヒ (fon hi)",
+   "tone_note": "可表示心情快樂，也可表示喜歡某人某事。",
+   "example": "看著你𠊎就當歡喜（看到你我就很開心）。"
+  },
+  {
+   "id": "hk-033",
+   "hakka_word": "毋會",
+   "category": "情感抒發",
+   "mandarin": "不會",
+   "sixian_pinyin": "mˇ voi",
+   "hailu_pinyin": "mˋ voiˇ",
+   "english_approx": "mm-voy",
+   "japanese_approx": "ム・ヴォイ (m voi)",
+   "tone_note": "常用否定詞，寫歌詞時常用來表達「不會忘記」。",
+   "example": "𠊎毋會放忒這段記憶（我不會忘記這段記憶）。"
+  },
+  {
+   "id": "hk-034",
+   "hakka_word": "煞猛",
+   "category": "情感抒發",
+   "mandarin": "認真、努力打拚",
+   "sixian_pinyin": "sadˋ mangˊ",
+   "hailu_pinyin": "shadˋ mangˋ",
+   "english_approx": "sahd-mung",
+   "japanese_approx": "サッ・マン (sad mang)",
+   "tone_note": "展現客家硬頸打拚精神的核心詞彙。",
+   "example": "後生人愛煞猛打拚（年輕人要努力打拚）。"
+  },
+  {
+   "id": "hk-035",
+   "hakka_word": "阿婆",
+   "category": "情感抒發",
+   "mandarin": "祖母、外婆（阿嬤）",
+   "sixian_pinyin": "aˊ poˇ",
+   "hailu_pinyin": "aˋ poˋ",
+   "english_approx": "ah-paw",
+   "japanese_approx": "ア・ポー (a po)",
+   "tone_note": "客語親屬稱謂，常承載最深的思鄉與親情記憶。",
+   "example": "阿婆煮个飯最香（阿婆煮的飯最香）。"
+  },
+  {
+   "id": "hk-036",
+   "hakka_word": "細人仔",
+   "category": "節慶生活",
+   "mandarin": "小孩子",
+   "sixian_pinyin": "se nginˇ eˋ",
+   "hailu_pinyin": "se nginˋ erˋ",
+   "english_approx": "say-nyin-eh",
+   "japanese_approx": "セー・ンギン・エ (se ngin e)",
+   "tone_note": "描寫童年回憶、客庄街巷氛圍的必備詞彙。",
+   "example": "細人仔在禾埕搞（小孩子在稻埕玩耍）。"
+  }
  ],
- "song_themes":[
-  {"id":"theme-mountain","name":"山城思鄉日常","mood_tags":["溫暖","懷舊"],"recommended_words":["轉屋下","山","茶","承蒙你"],"verse_idea":"用傍晚山路、窗邊茶香和熟悉家門描寫回家的路，把日常細節放進主歌。","chorus_idea":"以「轉屋下」作為反覆句，把思念唱成簡單、容易記住的客語呼喚。","bridge_idea":"先讓編曲收斂，只留人聲與吉他，再逐步加入和聲，唱出回家後的安心。"},
-  {"id":"theme-city","name":"都市微醺告白","mood_tags":["浪漫","微醺"],"recommended_words":["想你","靚","承蒙你","茶"],"verse_idea":"描寫下班後的街燈、雨滴與並肩走路的片刻，讓告白從小事自然浮現。","chorus_idea":"把「想你」放在旋律記憶點，唱出一句簡短的客語告白。","bridge_idea":"轉入私密低音量段落，再用鼓組和和聲推回最後一次副歌。"},
-  {"id":"theme-market","name":"客庄夜市煙火","mood_tags":["熱鬧","歡欣"],"recommended_words":["鬧熱","好食","共下","山歌"],"verse_idea":"用攤販叫賣、小吃香氣和朋友碰面聲，建立夜市流動畫面。","chorus_idea":"讓「鬧熱」與「共下」成為呼應短句，安排群唱或拍手節奏。","bridge_idea":"加入鑼鼓或環境音色作轉場，短暫收束後帶回明亮群唱。"},
-  {"id":"theme-blossom","name":"五月桐花雨","mood_tags":["清新","詩意"],"recommended_words":["桐花","山","月光","靚"],"verse_idea":"描寫白色花瓣落在山徑與肩頭，讓季節細節帶出相遇或告別。","chorus_idea":"以「桐花」為副歌意象，配合重複客語句呈現花瓣飄落韻律。","bridge_idea":"由木吉他轉為稀疏鋼琴或弦樂，唱出回憶後再回到溫柔副歌。"},
-  {"id":"theme-youth","name":"青春熱血出發","mood_tags":["勇敢","昂揚"],"recommended_words":["山歌","共下","靚","承蒙你"],"verse_idea":"寫年輕人離開熟悉街道，帶著家人的叮嚀往新城市出發。","chorus_idea":"用簡短有力的客語句配合大合唱，讓「共下」成為同行口號。","bridge_idea":"留出一段安靜，再堆疊鼓與和聲，把個人勇氣推展成集體出發。"}
+ "song_themes": [
+  {
+   "id": "theme-mountain",
+   "name": "山城思鄉日常",
+   "mood_tags": [
+    "溫暖",
+    "懷舊"
+   ],
+   "recommended_words": [
+    "轉屋下",
+    "山",
+    "茶",
+    "承蒙你"
+   ],
+   "verse_idea": "用傍晚山路、窗邊茶香和熟悉家門描寫回家的路，把日常細節放進主歌。",
+   "chorus_idea": "以「轉屋下」作為反覆句，把思念唱成簡單、容易記住的客語呼喚。",
+   "bridge_idea": "先讓編曲收斂，只留人聲與吉他，再逐步加入和聲，唱出回家後的安心。",
+   "sample_lyric": "轉屋下，山項个風輕輕吹過茶園（Zonˋ vugˋ haˊ, sanˊ hong ge fungˊ kiangˊ kiangˊ coiˊ go caˇ rienˇ）"
+  },
+  {
+   "id": "theme-city",
+   "name": "都市微醺告白",
+   "mood_tags": [
+    "浪漫",
+    "微醺"
+   ],
+   "recommended_words": [
+    "想你",
+    "靚",
+    "承蒙你",
+    "茶"
+   ],
+   "verse_idea": "描寫下班後的街燈、雨滴與並肩走路的片刻，讓告白從小事自然浮現。",
+   "chorus_idea": "把「想你」放在旋律記憶點，唱出一句簡短的客語告白。",
+   "bridge_idea": "轉入私密低音量段落，再用鼓組和和聲推回最後一次副歌。",
+   "sample_lyric": "這條暗夜街路，𠊎當想你（Ziaˋ tiauˇ am ia ge lu, ngaiˇ dongˊ xiongˋ ngiˇ）"
+  },
+  {
+   "id": "theme-market",
+   "name": "客庄夜市煙火",
+   "mood_tags": [
+    "熱鬧",
+    "歡欣"
+   ],
+   "recommended_words": [
+    "鬧熱",
+    "好食",
+    "共下",
+    "山歌"
+   ],
+   "verse_idea": "用攤販叫賣、小吃香氣和朋友碰面聲，建立夜市流動畫面。",
+   "chorus_idea": "讓「鬧熱」與「共下」成為呼應短句，安排群唱或拍手節奏。",
+   "bridge_idea": "加入鑼鼓或環境音色作轉場，短暫收束後帶回明亮群唱。",
+   "sample_lyric": "共下來唱山歌，今晡夜盡鬧熱（Kiungˋ haˊ loiˇ cong sanˊ goˊ, ginˊ buˊ ia qin nauˋ ngiedˋ）"
+  },
+  {
+   "id": "theme-blossom",
+   "name": "五月桐花雨",
+   "mood_tags": [
+    "清新",
+    "詩意"
+   ],
+   "recommended_words": [
+    "桐花",
+    "山",
+    "月光",
+    "靚"
+   ],
+   "verse_idea": "描寫白色花瓣落在山徑與肩頭，讓季節細節帶出相遇或告別。",
+   "chorus_idea": "以「桐花」為副歌意象，配合重複客語句呈現花瓣飄落韻律。",
+   "bridge_idea": "由木吉他轉為稀疏鋼琴或弦樂，唱出回憶後再回到溫柔副歌。",
+   "sample_lyric": "五月桐花落滿山，月光照著靚靚个你（Ngˋ ngied tungˇ faˊ log manˊ sanˊ, ngiedˋ gongˊ zeuˋ do jiangˊ jiangˊ ge ngiˇ）"
+  },
+  {
+   "id": "theme-youth",
+   "name": "青春熱血出發",
+   "mood_tags": [
+    "勇敢",
+    "昂揚"
+   ],
+   "recommended_words": [
+    "山歌",
+    "共下",
+    "靚",
+    "承蒙你"
+   ],
+   "verse_idea": "寫年輕人離開熟悉街道，帶著家人的叮嚀往新城市出發。",
+   "chorus_idea": "用簡短有力的客語句配合大合唱，讓「共下」成為同行口號。",
+   "bridge_idea": "留出一段安靜，再堆疊鼓與和聲，把個人勇氣推展成集體出發。",
+   "sample_lyric": "煞猛向前行，𠊎兜共下唱出自家个歌（Sadˋ mangˊ hiong qienˇ hangˇ, ngaiˇ deuˊ kiungˋ haˊ cong cudˋ cii gaˊ ge goˊ）"
+  }
  ],
- "music_genres":[
-  {"id":"genre-folk","name":"現代客語民謠 Acoustic Folk","bpm":"88 BPM","mood":"warm, intimate, nostalgic","instruments":"acoustic guitar, light piano, brushed percussion, subtle strings","prompt_template":"Create a contemporary Taiwanese folk song with intimate acoustic guitar, gentle piano, organic percussion, and warm storytelling vocals."},
-  {"id":"genre-city","name":"復古都會 City Pop","bpm":"108 BPM","mood":"romantic, bright, nostalgic","instruments":"clean electric guitar, analog synths, electric bass, crisp drums","prompt_template":"Create a polished retro city pop song with shimmering analog synths, clean electric guitar, grooving bass, and an uplifting nocturnal atmosphere."},
-  {"id":"genre-lofi","name":"療癒系 Lo-fi Chillhop","bpm":"78 BPM","mood":"calm, mellow, reflective","instruments":"soft piano, dusty drum loop, mellow bass, vinyl texture","prompt_template":"Create a mellow lo-fi chillhop track with soft piano, dusty drums, warm bass, gentle vinyl texture, and a relaxed reflective feel."},
-  {"id":"genre-rock","name":"輕快獨立搖滾 Indie Rock","bpm":"122 BPM","mood":"energetic, youthful, hopeful","instruments":"electric guitars, live drums, bass guitar, group backing vocals","prompt_template":"Create an energetic indie rock song with lively electric guitars, driving live drums, melodic bass, and an anthemic singalong chorus."},
-  {"id":"genre-ethno","name":"電子融合山歌 Ethno-Electronic","bpm":"100 BPM","mood":"cinematic, earthy, adventurous","instruments":"electronic beat, plucked strings, traditional melodic motifs, ambient synths","prompt_template":"Blend modern electronic production with Taiwanese Hakka folk-inspired melodic motifs, plucked strings, spacious synths, and an organic cinematic atmosphere."}
- ]
+ "music_genres": [
+  {
+   "id": "genre-folk",
+   "name": "現代客語民謠 Acoustic Folk",
+   "bpm": "88 BPM",
+   "mood": "warm, intimate, nostalgic",
+   "instruments": "acoustic guitar, light piano, brushed percussion, subtle strings",
+   "prompt_template": "Create a contemporary Taiwanese folk song with intimate acoustic guitar, gentle piano, organic percussion, and warm storytelling vocals."
+  },
+  {
+   "id": "genre-city",
+   "name": "復古都會 City Pop",
+   "bpm": "108 BPM",
+   "mood": "romantic, bright, nostalgic",
+   "instruments": "clean electric guitar, analog synths, electric bass, crisp drums",
+   "prompt_template": "Create a polished retro city pop song with shimmering analog synths, clean electric guitar, grooving bass, and an uplifting nocturnal atmosphere."
+  },
+  {
+   "id": "genre-lofi",
+   "name": "療癒系 Lo-fi Chillhop",
+   "bpm": "78 BPM",
+   "mood": "calm, mellow, reflective",
+   "instruments": "soft piano, dusty drum loop, mellow bass, vinyl texture",
+   "prompt_template": "Create a mellow lo-fi chillhop track with soft piano, dusty drums, warm bass, gentle vinyl texture, and a relaxed reflective feel."
+  },
+  {
+   "id": "genre-rock",
+   "name": "輕快獨立搖滾 Indie Rock",
+   "bpm": "122 BPM",
+   "mood": "energetic, youthful, hopeful",
+   "instruments": "electric guitars, live drums, bass guitar, group backing vocals",
+   "prompt_template": "Create an energetic indie rock song with lively electric guitars, driving live drums, melodic bass, and an anthemic singalong chorus."
+  },
+  {
+   "id": "genre-ethno",
+   "name": "電子融合山歌 Ethno-Electronic",
+   "bpm": "100 BPM",
+   "mood": "cinematic, earthy, adventurous",
+   "instruments": "electronic beat, plucked strings, traditional melodic motifs, ambient synths",
+   "prompt_template": "Blend modern electronic production with Taiwanese Hakka folk-inspired melodic motifs, plucked strings, spacious synths, and an organic cinematic atmosphere."
+  }
+ ],
+ "phonetic_system": {
+  "initials": [
+   {
+    "symbol": "b",
+    "ipa": "[p]",
+    "example": "粄 banˋ",
+    "note": "雙唇不送氣清塞音（近似注音 ㄅ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "p",
+    "ipa": "[pʰ]",
+    "example": "婆 poˇ",
+    "note": "雙唇送氣清塞音（近似注音 ㄆ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "m",
+    "ipa": "[m]",
+    "example": "妹 moi",
+    "note": "雙唇鼻音，亦可作鼻音韻尾 -m",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "f",
+    "ipa": "[f]",
+    "example": "風 fungˊ",
+    "note": "唇齒清擦音（近似注音 ㄈ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "v",
+    "ipa": "[v]",
+    "example": "屋 vugˋ",
+    "note": "唇齒濁擦音（近似英文 v）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "d",
+    "ipa": "[t]",
+    "example": "當 dongˊ",
+    "note": "舌尖不送氣清塞音（近似注音 ㄉ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "t",
+    "ipa": "[tʰ]",
+    "example": "桐 tungˇ",
+    "note": "舌尖送氣清塞音（近似注音 ㄊ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "n",
+    "ipa": "[n]",
+    "example": "你 ngiˇ / 鬧 nauˋ",
+    "note": "舌尖鼻音，亦可作韻尾 -n",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "l",
+    "ipa": "[l]",
+    "example": "擂 luiˇ",
+    "note": "舌尖邊音（近似注音 ㄌ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "g",
+    "ipa": "[k]",
+    "example": "歌 goˊ",
+    "note": "舌根不送氣清塞音（近似注音 ㄍ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "k",
+    "ipa": "[kʰ]",
+    "example": "客 kagˋ / 共 kiungˋ",
+    "note": "舌根送氣清塞音（近似注音 ㄎ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "ng",
+    "ipa": "[ŋ]",
+    "example": "𠊎 ngaiˇ",
+    "note": "舌根鼻音（類似英文 sing 尾音置於字首）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "h",
+    "ipa": "[h]",
+    "example": "好 hoˋ",
+    "note": "喉擦音（近似注音 ㄏ）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "j / z",
+    "ipa": "[tɕ / ts]",
+    "example": "靚 jiangˊ / 轉 zonˋ",
+    "note": "z 為舌尖塞擦音；j 為舌面前音（後接 i）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "q / c",
+    "ipa": "[tɕʰ / tsʰ]",
+    "example": "七 qidˋ / 茶 caˇ",
+    "note": "c 為送氣舌尖音；q 為送氣舌面音（後接 i）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "x / s",
+    "ipa": "[ɕ / s]",
+    "example": "想 xiongˋ / 山 sanˊ",
+    "note": "s 為舌尖擦音；x 為舌面擦音（後接 i）",
+    "dialect": "通用"
+   },
+   {
+    "symbol": "zh",
+    "ipa": "[tʃ]",
+    "example": "轉 zhonˋ",
+    "note": "海陸腔捲舌不送氣音（四縣腔無此音）",
+    "dialect": "海陸腔專用"
+   },
+   {
+    "symbol": "ch",
+    "ipa": "[tʃʰ]",
+    "example": "茶 chaˋ",
+    "note": "海陸腔捲舌送氣音（四縣腔無此音）",
+    "dialect": "海陸腔專用"
+   },
+   {
+    "symbol": "sh",
+    "ipa": "[ʃ]",
+    "example": "承 shinˊ",
+    "note": "海陸腔捲舌清擦音（四縣腔無此音）",
+    "dialect": "海陸腔專用"
+   },
+   {
+    "symbol": "rh",
+    "ipa": "[ʒ]",
+    "example": "雨 rhuiˊ",
+    "note": "海陸腔捲舌濁擦音（近似日語/法語 j 感）",
+    "dialect": "海陸腔專用"
+   },
+   {
+    "symbol": "零聲母",
+    "ipa": "[∅]",
+    "example": "阿 aˊ / 屋 vugˋ",
+    "note": "直接以韻母開頭，共計 21 個聲母體系",
+    "dialect": "通用"
+   }
+  ],
+  "finals_groups": [
+   {
+    "group": "基本單韻母（6 個）",
+    "items": "a, e, i, o, u, ii（舌尖元音，如「食 siidˋ」）"
+   },
+   {
+    "group": "主要複韻母（代表）",
+    "items": "ai, au, oi, eu, ia, ie, io, iu, ua, ue, ui, iau, ieu, uai"
+   },
+   {
+    "group": "鼻音韻尾（-m, -n, -ng）",
+    "items": "am, an, ang, em, en, eng, im, in, iang, iong, un, ung（閉口 -m 如「啉 limˊ」）"
+   },
+   {
+    "group": "入聲韻尾（-b, -d, -g）",
+    "items": "ab, ad, ag, eb, ed, eg, ib, id, ud, ug（短促收尾不吐氣，如「食 siidˋ」「客 hagˋ」）"
+   }
+  ],
+  "tones": [
+   {
+    "name": "陰平",
+    "sixian": "ˊ (24 中升調)",
+    "hailu": "ˋ (53 高降調)",
+    "example": "山 sanˊ（四）／ sanˋ（海）"
+   },
+   {
+    "name": "陽平",
+    "sixian": "ˇ (11 低平調)",
+    "hailu": "ˊ (55 高平調)",
+    "example": "茶 caˇ（四）／ chaˊ（海）"
+   },
+   {
+    "name": "上聲",
+    "sixian": "ˋ (31 低降調)",
+    "hailu": "ˊ (24 中升調)",
+    "example": "好 hoˋ（四）／ hoˊ（海）"
+   },
+   {
+    "name": "去聲",
+    "sixian": "（無符號）(55 高平調)",
+    "hailu": "ˇ (11 低平調) / ⁺ (33 中平)",
+    "example": "去 hi（四）／ hiˇ（海）"
+   },
+   {
+    "name": "陰入",
+    "sixian": "ˋ (2 短低調，接 -b/-d/-g)",
+    "hailu": "ˋ (5 短高調，接 -b/-d/-g)",
+    "example": "食 siidˋ（陽入例：入聲短促收尾）"
+   },
+   {
+    "name": "陽入",
+    "sixian": "（無符號）(5 短高調)",
+    "hailu": "（無符號）(2 短低調)",
+    "example": "月 ngied（四）／ ngied（海）"
+   }
+  ]
+ }
 }
