@@ -232,6 +232,8 @@ function renderDictionary(resetPage = true) {
 
   if (qNorm) {
     list.sort((a, b) => scoreMatch(b, rawQ) - scoreMatch(a, rawQ));
+  } else {
+    list.sort((a, b) => (a.hakka_word.includes("□") ? 1 : 0) - (b.hakka_word.includes("□") ? 1 : 0));
   }
 
   state.filteredEntries = list;
