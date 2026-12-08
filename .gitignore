@@ -1,0 +1,16 @@
+# 作業系統
+.DS_Store
+Thumbs.db
+desktop.ini
+# 編輯器
+.vscode/
+.idea/
+*.swp
+# 相依套件
+node_modules/
+# 機密與環境變數
+.env
+.env.*
+# 記錄與暫存
+*.log
+*.tmp
